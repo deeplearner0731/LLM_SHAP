@@ -2,7 +2,7 @@
 
 An interactive **Shiny for Python** app that demonstrates estimand-aware modeling and model interpretability using:
 
-- **XGBoost, random forest, and parametric baselines** (linear, logistic, Cox) In addition to these models, We’ve provided a shiny app for DeepRAB: https://github.com/deeplearner0731/DeepRAB_shiny_app
+- **XGBoost, random forest, and parametric baselines** (linear, logistic, Cox). In addition to these models, we’ve provided a deep learning-based shiny app for DeepRAB: https://github.com/deeplearner0731/DeepRAB_shiny_app
 - **Original (clinical), A-learning and W-learning objectives** for continuous, binary and time-to-event outcomes
 - **SHAP** (global + local explanations)
 - **LIME** (local explanations)
